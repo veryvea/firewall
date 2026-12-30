@@ -17,7 +17,7 @@ Lab firewall dan deteksi jaringan: konsep firewall, IDS/IPS, dan Suricata; integ
 | 1 | [Firewall — Konsep Dasar & Cara Kerja](./firewall-basics-and-concepts/) | Jenis firewall, cara kerja, dan kombinasinya dengan IDS/IPS. | [▶️ Tonton](https://youtu.be/KZbySud9L3c) |
 | 2 | [IDS & IPS](./IDS-IPS/) | Konsep IDS dan IPS: cara kerja, perbandingan, metode deteksi. | [▶️ Tonton](https://youtu.be/a7dwX8LnINw) |
 | 3 | [Suricata — Engine IDS/IPS](./suricata-concept/) | Suricata: definisi, jenis rules, dan integrasi dengan Splunk SIEM. | [▶️ Tonton](https://youtu.be/_E3yVBDhxrc) |
-| 4 | [Integrasi Firewall ke SIEM — OPNsense → Splunk](./integrasi%20firewall-%3Esplunk/) | Mengirim log OPNsense ke Splunk secara real-time lewat Syslog UDP 514. | [▶️ Tonton](https://youtu.be/sPRvSwbKl9E) |
+| 4 | [Integrasi Firewall ke SIEM — OPNsense → Splunk](./integrasi-firewall-splunk/) | Mengirim log OPNsense ke Splunk secara real-time lewat Syslog UDP 514. | [▶️ Tonton](https://youtu.be/sPRvSwbKl9E) |
 | 5 | [Suricata Detection — Nmap Scan](./Suricata-Detection-NMAP/) | Verifikasi deteksi Nmap scan; alert dikirim ke Splunk dalam format EVE JSON. | [▶️ Tonton](https://youtu.be/5hg_m_DpZfY) |
 | 6 | [Suricata Detection — Nikto](./Suricata-Detection-Nikto/) | Deteksi web vulnerability scanning Nikto dengan Suricata. | [▶️ Tonton](https://youtu.be/x53LVeUtzdc) |
 
@@ -42,12 +42,16 @@ firewall/
 ├── firewall-basics-and-concepts/
 ├── IDS-IPS/
 ├── suricata-concept/
-├── integrasi firewall->splunk/
+├── integrasi-firewall-splunk/
 ├── Suricata-Detection-NMAP/
 ├── Suricata-Detection-Nikto/
 ├── LICENSE
 └── README.md
 ```
+
+## 📌 Catatan
+
+- Folder `integrasi-firewall-splunk` sebelumnya bernama `integrasi firewall->splunk`; tanda `>` dan spasi tidak bisa dibuka lewat URL GitHub, jadi namanya diubah.
 
 ## 🔗 Tautan
 
